@@ -5,15 +5,15 @@ Each keeps its own license. Lists marked non-commercial must not be used commerc
 
 | id | title | license | origin | fetched (UTC) | sha256 (first 12) |
 |---|---|---|---|---|---|
-| IDN-0 | 🇮🇩id 🇲🇾my: ABPindo | GPL-3.0 or CC BY-SA 3.0 (https://github.com/ABPindo/indonesianadblockrules/blob/master/LICENSE) | https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt | 2026-11-29T07:28:55Z | 635b127df923 |
-| easylist | EasyList | GPL-3.0 or CC BY-SA 3.0 (https://easylist.to/pages/licence.html) | https://ublockorigin.github.io/uAssets/thirdparties/easylist.txt | 2026-11-29T07:28:52Z | 356059390bb7 |
-| easyprivacy | EasyPrivacy | GPL-3.0 or CC BY-SA 3.0 (https://easylist.to/pages/licence.html) | https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt | 2026-11-29T07:28:53Z | 3a97661628f7 |
-| plowe-0 | Peter Lowe’s Ad and tracking server list | McRae GPL - NON-COMMERCIAL use only (https://pgl.yoyo.org/license/) | https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext | 2026-11-29T07:28:55Z | e457d19942c5 |
-| public_suffix_list.dat | public_suffix_list.dat | MPL-2.0 (https://publicsuffix.org/list/) | https://publicsuffix.org/list/public_suffix_list.dat | 2026-11-29T07:28:55Z | 7525adf361de |
-| ublock-badlists | ublock-badlists | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/badlists.txt | 2026-11-29T07:28:55Z | f39a41da5b36 |
-| ublock-badware | uBlock filters – Badware risks | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/badware.txt | 2026-11-29T07:28:52Z | d76e1613accf |
-| ublock-filters | uBlock filters – Ads | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/filters.txt | 2026-11-29T07:28:52Z | ec0d79b8a79c |
-| ublock-privacy | uBlock filters – Privacy | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/privacy.txt | 2026-11-29T07:28:52Z | eb77efd16214 |
-| ublock-quick-fixes | uBlock filters – Quick fixes | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt | 2026-11-29T07:28:52Z | 1834c527cefc |
-| ublock-unbreak | uBlock filters – Unbreak | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/unbreak.txt | 2026-11-29T07:28:52Z | 287ff246579f |
-| urlhaus-1 | Online Malicious URL Blocklist | CC0-1.0 (https://gitlab.com/malware-filter/urlhaus-filter/-/blob/main/LICENSE.md) | https://malware-filter.gitlab.io/urlhaus-filter/urlhaus-filter-vivaldi-online.txt | 2026-11-29T07:28:54Z | 72a2c51ce893 |
+| IDN-0 | 🇮🇩id 🇲🇾my: ABPindo | GPL-3.0 or CC BY-SA 3.0 (https://github.com/ABPindo/indonesianadblockrules/blob/master/LICENSE) | https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt | 2026-11-29T20:32:08Z | 635b127df923 |
+| easylist | EasyList | GPL-3.0 or CC BY-SA 3.0 (https://easylist.to/pages/licence.html) | https://ublockorigin.github.io/uAssets/thirdparties/easylist.txt | 2026-11-29T20:32:07Z | d30bd50ae16f |
+| easyprivacy | EasyPrivacy | GPL-3.0 or CC BY-SA 3.0 (https://easylist.to/pages/licence.html) | https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt | 2026-11-29T20:32:07Z | e7b04d7c01a9 |
+| plowe-0 | Peter Lowe’s Ad and tracking server list | McRae GPL - NON-COMMERCIAL use only (https://pgl.yoyo.org/license/) | https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext | 2026-11-29T20:32:08Z | 8abd05a4ac2d |
+| public_suffix_list.dat | public_suffix_list.dat | MPL-2.0 (https://publicsuffix.org/list/) | https://publicsuffix.org/list/public_suffix_list.dat | 2026-11-29T20:32:08Z | 7525adf361de |
+| ublock-badlists | ublock-badlists | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/badlists.txt | 2026-11-29T20:32:08Z | f39a41da5b36 |
+| ublock-badware | uBlock filters – Badware risks | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/badware.txt | 2026-11-29T20:32:07Z | d76e1613accf |
+| ublock-filters | uBlock filters – Ads | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/filters.txt | 2026-11-29T20:32:07Z | ec0d79b8a79c |
+| ublock-privacy | uBlock filters – Privacy | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/privacy.txt | 2026-11-29T20:32:07Z | eb77efd16214 |
+| ublock-quick-fixes | uBlock filters – Quick fixes | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt | 2026-11-29T20:32:07Z | 1834c527cefc |
+| ublock-unbreak | uBlock filters – Unbreak | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | https://ublockorigin.github.io/uAssets/filters/unbreak.txt | 2026-11-29T20:32:07Z | 7408fa4731c5 |
+| urlhaus-1 | Online Malicious URL Blocklist | CC0-1.0 (https://gitlab.com/malware-filter/urlhaus-filter/-/blob/main/LICENSE.md) | https://malware-filter.gitlab.io/urlhaus-filter/urlhaus-filter-vivaldi-online.txt | 2026-11-29T20:32:08Z | e42990d24998 |
