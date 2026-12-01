@@ -6,7 +6,7 @@
    "source_url": "https://ublockorigin.github.io/uAssets/filters/filters.txt",
    "bytes": 462687,
    "sha256": "e60c5e126d792f8e7225cada39b28bf41560368a87843ed3eebbc83623361f63",
-   "fetched_at": "2026-11-30T08:24:48Z",
+   "fetched_at": "2026-12-01T02:05:52Z",
    "license": "GPL-3.0",
    "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE"
   },
@@ -16,7 +16,7 @@
    "source_url": "https://ublockorigin.github.io/uAssets/filters/badware.txt",
    "bytes": 273512,
    "sha256": "d76e1613accf6258b994f3b694102db580fd3b534dedfbc703273d3df40ddb79",
-   "fetched_at": "2026-11-30T08:24:48Z",
+   "fetched_at": "2026-12-01T02:05:52Z",
    "license": "GPL-3.0",
    "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE"
   },
@@ -24,9 +24,9 @@
    "title": "uBlock filters – Privacy",
    "file": "lists/ublock-privacy.txt",
    "source_url": "https://ublockorigin.github.io/uAssets/filters/privacy.txt",
-   "bytes": 186122,
-   "sha256": "2a02cd8f111e13db6a4c1af42f2d9cc247ab2d078979bd9b8a1229971caa8292",
-   "fetched_at": "2026-11-30T08:24:48Z",
+   "bytes": 185919,
+   "sha256": "4f91b371370e5f0b44173a131cb8493e7cc18d8b7136a833c0a3c9cd98432a1c",
+   "fetched_at": "2026-12-01T02:05:52Z",
    "license": "GPL-3.0",
    "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE"
   },
@@ -36,7 +36,7 @@
    "source_url": "https://ublockorigin.github.io/uAssets/filters/unbreak.txt",
    "bytes": 282030,
    "sha256": "7408fa4731c50e2a1a910e1122941402699ddbab274476bd42ff069f401f0dbc",
-   "fetched_at": "2026-11-30T08:24:48Z",
+   "fetched_at": "2026-12-01T02:05:52Z",
    "license": "GPL-3.0",
    "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE"
   },
@@ -46,7 +46,7 @@
    "source_url": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
    "bytes": 78939,
    "sha256": "1834c527cefc732552da286413538d0d66e1dab4cb260514b6e975373b0fea6c",
-   "fetched_at": "2026-11-30T08:24:48Z",
+   "fetched_at": "2026-12-01T02:05:52Z",
    "license": "GPL-3.0",
    "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE"
   },
@@ -54,9 +54,9 @@
    "title": "EasyList",
    "file": "lists/easylist.txt",
    "source_url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist.txt",
-   "bytes": 2103307,
-   "sha256": "3841c90329bb55d0f39d6c1238b1f216ab04d76a0f9b5546bcfe83208ca334eb",
-   "fetched_at": "2026-11-30T08:24:49Z",
+   "bytes": 2083591,
+   "sha256": "6a3a490f76f02e1c668bd2d77cf95994ed3235830896a642e65819f2f940464d",
+   "fetched_at": "2026-12-01T02:05:52Z",
    "license": "GPL-3.0 or CC BY-SA 3.0",
    "license_url": "https://easylist.to/pages/licence.html"
   },
@@ -64,9 +64,9 @@
    "title": "EasyPrivacy",
    "file": "lists/easyprivacy.txt",
    "source_url": "https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt",
-   "bytes": 1514507,
-   "sha256": "3e83549f23d73ca3dd05fdfee3a1af6195871c87ceadc8e6e538cc80ce953b70",
-   "fetched_at": "2026-11-30T08:24:49Z",
+   "bytes": 1514444,
+   "sha256": "b778cdc926c6e65a93a482edec399ae3b3d6e3917ee0f0f0a258060afae5f076",
+   "fetched_at": "2026-12-01T02:05:52Z",
    "license": "GPL-3.0 or CC BY-SA 3.0",
    "license_url": "https://easylist.to/pages/licence.html"
   },
@@ -74,9 +74,9 @@
    "title": "Online Malicious URL Blocklist",
    "file": "lists/urlhaus-1.txt",
    "source_url": "https://malware-filter.gitlab.io/urlhaus-filter/urlhaus-filter-vivaldi-online.txt",
-   "bytes": 13149643,
-   "sha256": "bf628551a8785d1b8e564947bb6d9b2607e1596c2bcb3bfebae8b68e248e2b01",
-   "fetched_at": "2026-11-30T08:24:50Z",
+   "bytes": 13452836,
+   "sha256": "04b6ffa0eda02ffb9f0be2bd7a1b715493873ccb6304d7886882486567e4ccb5",
+   "fetched_at": "2026-12-01T02:05:53Z",
    "license": "CC0-1.0",
    "license_url": "https://gitlab.com/malware-filter/urlhaus-filter/-/blob/main/LICENSE.md"
   },
@@ -86,7 +86,7 @@
    "source_url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext",
    "bytes": 95592,
    "sha256": "8abd05a4ac2d3bb387c092500735b40b541c9d54c6215aa6f98da0a9d657ce50",
-   "fetched_at": "2026-11-30T08:24:51Z",
+   "fetched_at": "2026-12-01T02:05:54Z",
    "license": "McRae GPL - NON-COMMERCIAL use only",
    "license_url": "https://pgl.yoyo.org/license/"
   },
@@ -96,7 +96,7 @@
    "source_url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
    "bytes": 319733,
    "sha256": "635b127df923abb4d388e75e77fc04c1211fcee4e30e9a2f93cbc987dc31f320",
-   "fetched_at": "2026-11-30T08:24:51Z",
+   "fetched_at": "2026-12-01T02:05:54Z",
    "license": "GPL-3.0 or CC BY-SA 3.0",
    "license_url": "https://github.com/ABPindo/indonesianadblockrules/blob/master/LICENSE"
   },
@@ -106,7 +106,7 @@
    "source_url": "https://ublockorigin.github.io/uAssets/filters/badlists.txt",
    "bytes": 5299,
    "sha256": "f39a41da5b3612014f8149354707089dba13c644f72b991832fab10f0eb8d16e",
-   "fetched_at": "2026-11-30T08:24:51Z",
+   "fetched_at": "2026-12-01T02:05:54Z",
    "license": "GPL-3.0",
    "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE"
   },
@@ -116,7 +116,7 @@
    "source_url": "https://publicsuffix.org/list/public_suffix_list.dat",
    "bytes": 346203,
    "sha256": "ea32cc08a4ce51c987b1f52d548ebb2c331c168c001b2a406b89104eebb66c19",
-   "fetched_at": "2026-11-30T08:24:51Z",
+   "fetched_at": "2026-12-01T02:05:54Z",
    "license": "MPL-2.0",
    "license_url": "https://publicsuffix.org/list/"
   }
