@@ -5,8 +5,8 @@
 // Please pull this list from, and only from https://publicsuffix.org/list/public_suffix_list.dat,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// VERSION: 2026-12-03_07-50-19_UTC
-// COMMIT: 1d6c7c89ac79168a6a35567630b1f4ee17fe5755
+// VERSION: 2026-12-03_12-11-11_UTC
+// COMMIT: adbe358022d5d7024cbdfbbaa3c5e3f2ceac834c
 
 // Instructions on pulling and using this list can be found at https://publicsuffix.org/list/.
 
@@ -14262,7 +14262,7 @@ hepforge.org
 // Hercules : https://hercules.app
 // Submitted by Brendan Falk <security@hercules.app>
 onhercules.app
-hercules-app.com
+*.hercules.cloud
 hercules-dev.com
 
 // here.now : https://here.now/
