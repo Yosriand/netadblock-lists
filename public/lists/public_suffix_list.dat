@@ -5,8 +5,8 @@
 // Please pull this list from, and only from https://publicsuffix.org/list/public_suffix_list.dat,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// VERSION: 2026-12-06_16-51-08_UTC
-// COMMIT: 52b56c3b80bff0fceb64cf36bd4686c793cf0ad7
+// VERSION: 2026-12-07_07-21-30_UTC
+// COMMIT: e789400157b985a12e1f7478d3ed85211b8a3349
 
 // Instructions on pulling and using this list can be found at https://publicsuffix.org/list/.
 
@@ -15554,10 +15554,13 @@ operaunite.com
 // Submitted by Alexandre Linte <alexandre.linte@orange.com>
 tech.orange
 
-// OsSav Technology Ltd. : https://ossav.com/
-// Submitted by OsSav Technology Ltd. <support@ossav.com>
-// https://nic.can.re
+// Osbil Technology Ltd. : https://www.yoncu.com/
+// https://nic.can.re/
+// https://nic.var.re/
+// https://nic.var.re/en/policies
+// Submitted by Yoncu Bilisim Cozumleri <destek@yoncu.com>
 can.re
+var.re
 
 // Oursky Limited : https://authgear.com/
 // Submitted by Authgear Team <hello@authgear.com> & Skygear Developer <hello@skygear.io>
